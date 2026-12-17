@@ -60,8 +60,7 @@ ChatGPT를 활용하여 서비스 아이디어를 구체화하고 HTML, CSS, Jav
 
 ## 학습 데이터 출처
 
-- TrashNet: https://github.com/garythung/trashnet
-- 추가 일반쓰레기 데이터셋: [실제 사용한 데이터셋 이름 및 URL 입력]
+- https://www.kaggle.com/datasets/sumn2u/garbage-classification-v2
 
 ## 유의사항
 
