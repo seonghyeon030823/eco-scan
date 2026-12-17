@@ -41,8 +41,8 @@ HTML, CSS, JavaScript, Teachable Machine, TensorFlow.js, Visual Studio Code, Git
 
 ## 웹앱 실행 주소
 
-- GitHub 저장소: [저장소 URL 입력]
-- GitHub Pages: [배포 URL 입력]
+- GitHub 저장소: https://github.com/seonghyeon030823/eco-scan
+- GitHub Pages: https://seonghyeon030823.github.io/eco-scan/
 
 ## 파일 구성
 
