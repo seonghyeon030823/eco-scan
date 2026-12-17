@@ -1,0 +1,161 @@
+:root {
+    --green: #276749;
+    --bg: #f7f8f5;
+    --text: #202820;
+    --border: #dce5dc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial,"Malgun Gothic",sans-serif;
+    line-height: 1.65;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 18px max(24px,calc((100% - 560px)/2));
+    color: var(--green);
+    font-size: 23px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    padding: 38px 20px;
+}
+
+h1 {
+    font-size: clamp(24px,5vw,32px);
+    letter-spacing: -1.5px;
+    text-align: center;
+    margin: 0;
+}
+
+.intro {
+    text-align: center;
+    color: #59665d;
+    font-size: 14px;
+    margin: 8px 0 30px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 16px;
+}
+
+.preview {
+    height: 250px;
+    background: var(--bg);
+    border: 1px dashed #b9cbbd;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    color: #59665d;
+    font-size: 14px;
+}
+
+.preview img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+.button, button {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 13px;
+    text-align: center;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button {
+    background: var(--green);
+    color: white;
+    margin-top: 16px;
+}
+
+button {
+    background: white;
+    color: var(--green);
+    border: 1px solid var(--border);
+}
+
+.button:hover, button:hover {
+    opacity: .85;
+}
+
+#status, footer, .caption, #note {
+    font-size: 13px;
+    color: #59665d;
+}
+
+#status {
+    margin: 12px 0 0;
+    text-align: center;
+}
+
+.result-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--green);
+}
+
+h2 {
+    font-size: 28px;
+    margin: 0;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+progress {
+    width: 100%;
+    height: 10px;
+    accent-color: var(--green);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 22px 0;
+}
+
+ol {
+    padding-left: 22px;
+}
+
+li {
+    margin: 6px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 0 20px 24px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.button:focus-within, button:focus-visible {
+    outline: 3px solid #87b99b;
+}
